@@ -1,0 +1,57 @@
+  * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial;
+            margin: 20px;
+        }
+
+        header {
+            display: block;
+            background: rgb(221, 221, 221);
+            padding: 18px;
+            text-align: center;
+        }
+
+        header h2 {
+            display: inline;
+            margin: 0;
+        }
+
+        nav {
+            display: block;
+            background: rgb(244, 244, 244);
+            padding: 10px;
+            overflow: auto;
+        }
+
+        nav a {
+            display: inline-block;
+            background: rgb(173, 216, 230);
+            color: rgb(34, 34, 34);
+            text-decoration: none;
+            padding: 10px;
+            margin: 3px;
+        }
+
+        nav a:hover {
+            background: rgb(145, 217, 145);
+        }
+
+        .float-menu a {
+            float: left;
+            background: rgb(144, 238, 144);
+        }
+
+        .clearfix::after {
+            content: "";
+            display: block;
+            clear: both;
+        }
+
+        .note {
+            display: block;
+            margin-top: 20px;
+        }
+    

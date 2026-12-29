@@ -1,0 +1,63 @@
+   body {
+            font-family: Arial, sans-serif;
+            background: rgb(243, 245, 249);
+            margin: 0;
+            color: rgb(34, 34, 34);
+        }
+
+        header {
+            background: rgb(34, 34, 34);
+            color: rgb(255, 255, 255);
+            text-align: center;
+            padding: 16px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .product {
+            width: 280px;
+            margin: 35px auto;
+            background: rgb(255, 255, 255);
+            padding: 15px;
+            border: 1px solid rgb(221, 221, 221);
+            border-radius: 6px;
+            box-shadow: 0 2px 8px rgb(204, 204, 204);
+        }
+
+        .product img {
+            width: 100%;
+            height: 290px;
+            object-fit: cover;
+            border: 1px solid rgb(221, 221, 221);
+        }
+
+        .name {
+            font-weight: bold;
+            margin: 10px 0 5px;
+        }
+
+        .description {
+            font-size: 13px;
+            color: rgb(85, 85, 85);
+        }
+
+        .price {
+            color: rgb(0, 128, 0);
+            font-weight: bold;
+        }
+
+        .old-price {
+            text-decoration: line-through;
+            color: rgb(136, 136, 136);
+            font-size: 13px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: rgb(8, 116, 209);
+            color: rgb(255, 255, 255);
+            border: 0;
+            border-radius: 4px;
+            cursor: pointer;
+        }
